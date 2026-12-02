@@ -74,6 +74,11 @@ document.querySelectorAll('.episodes').forEach((picker) => {
     }
     episodes.forEach((item) => item.removeAttribute('aria-current'));
     episode.setAttribute('aria-current', 'true');
+    const list = episode.closest('ol');
+    if (list.scrollWidth > list.clientWidth) {
+      const item = episode.parentElement;
+      list.scrollTo({ left: Math.max(0, item.offsetLeft - list.offsetLeft - (list.clientWidth - item.offsetWidth) / 2), behavior: 'smooth' });
+    }
     card.querySelector('.video-error')?.remove();
     video.pause();
     video.poster = episode.dataset.poster;
