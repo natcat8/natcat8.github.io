@@ -11,7 +11,7 @@ This is a plain HTML, CSS, and JavaScript site, with no build dependencies.
 - `assets/`: local images and video assets.
 - `script.js`: small progressive enhancements.
 
-Forty original videos and their poster images are hosted locally. The four case-study cards, Tech + AI community card, and three outdoor reel cards have video pickers (`.episodes`); tapping a thumbnail swaps the main player, label, and stats. Without JavaScript the thumbnails link directly to the video files. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
+Thirty-nine original videos and their poster images are hosted locally. The four case-study cards, Tech + AI community card, and three outdoor reel cards have video pickers (`.episodes`); tapping a thumbnail swaps the main player, label, and stats. Without JavaScript the thumbnails link directly to the video files. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
 
 ## Updating work
 
@@ -21,9 +21,9 @@ To add a video to a case study, add an `<li>` to that card's `.episodes` list wi
 
 The sixteen case-study metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The outdoor reel stats come from Natalia and her public Instagram posts (December 2026); views and shares come from Natalia, as do all four stats for outdoor explainer video 5. For the four GitHub Universe 2026 reels (videos 5–8), views and shares come from Natalia, and likes and comments come from GitHub’s public Instagram posts (December 2026).
 
-Tech + AI community likes and comments come from the supplied public Instagram posts (December 2026). Views and shares are unverified, so these five clips keep the supplied order until comparable view counts are available.
+Tech + AI community views and shares come from Natalia, and likes and comments come from the supplied public Instagram posts (December 2026).
 
-The “10M views on featured videos (approx.)” stat rounds the 9,774,600 views summed once per video across the 35 picker entries with known view counts to the nearest million. It excludes the community videos with unknown counts and all unlisted work (including The Dodo). It is not a career-total estimate or a count of unique viewers; recalculate it when view counts change.
+The “10M views on featured videos (approx.)” stat rounds the 9,955,500 views summed once per video across the 39 picker entries to the nearest million. It excludes all unlisted work (including The Dodo). It is not a career-total estimate or a count of unique viewers; recalculate it when view counts change.
 
 Photos, videos, brand logos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
