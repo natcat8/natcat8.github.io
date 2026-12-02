@@ -1,2 +1,32 @@
-# natcat8.github.io
-Natalia Torres — social video producer and UGC creator portfolio
+# Natalia Torres — portfolio
+
+A retro, tech-meets-outdoors portfolio for Natalia's social video production and UGC work. Pixel landscapes and forest-green panels frame real video work, historical social metrics, and testimonials.
+
+## Editing
+
+This is a plain HTML, CSS, and JavaScript site, with no build dependencies.
+
+- `index.html`: copy, projects, and contact links.
+- `styles.css`: layout, colors, typography, and responsive styles.
+- `assets/`: local images and video assets.
+- `script.js`: small progressive enhancements.
+
+Six original videos and their poster images are hosted locally. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
+
+## Updating work
+
+Each `.video-card` in `index.html` contains its video, poster, written summary, and optional metric badges. Put new media in `assets/`, use descriptive filenames, keep `preload="none"` and `playsinline`, and update the video label and summary. Include captions in video exports or add a WebVTT track for new spoken content.
+
+The four metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The UGC selections have no metrics because none were verified for those clips.
+
+Photos, videos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
+
+## Preview
+
+Run `python3 -m http.server 8000` from this directory, then open `http://localhost:8000`.
+
+## Publishing
+
+The GitHub Actions workflow deploys on pushes to `main` or a manual dispatch. In repository **Settings → Pages**, select **GitHub Actions** as the source. The intended URL is https://natcat8.github.io/.
+
+No custom domain is configured. The existing nataliabtorres.com site and DNS are unchanged.
