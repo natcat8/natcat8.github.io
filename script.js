@@ -61,7 +61,6 @@ document.querySelectorAll('.episodes').forEach((picker) => {
   const card = picker.closest('.video-card');
   const video = card.querySelector('video');
   const source = video.querySelector('source');
-  const type = card.querySelector('.episode-type');
   const stats = [...card.querySelectorAll('.video-stats dd')];
   const episodes = [...picker.querySelectorAll('.episode')];
   picker.addEventListener('click', (event) => {
@@ -92,6 +91,5 @@ document.querySelectorAll('.episodes').forEach((picker) => {
       stats[index].parentElement.hidden = !value;
     });
     card.querySelector('.video-stats').hidden = !statValues.some(Boolean);
-    type.textContent = `Video ${episodes.indexOf(episode) + 1} of ${episodes.length} · ${episode.dataset.title}`;
   });
 });
