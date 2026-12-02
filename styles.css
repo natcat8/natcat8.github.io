@@ -59,8 +59,8 @@
 @media(min-width:601px) and (max-width:720px){.hero-visual{padding-left:0}.portrait-window{width:190px}.portrait-window>img{height:235px}.hero-badge{right:0;font-size:12px}}
 @media(min-width:601px) and (max-width:640px){.hero{grid-template-columns:1.3fr 1fr}.portrait-window{width:175px}.portrait-window>img{height:220px}}
 /* Six-video picker */
-.episodes--six ol{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px)/4);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;padding:5px;margin:-5px;scrollbar-width:thin;scrollbar-color:var(--ink) transparent}
-.episodes--six li{scroll-snap-align:start;scroll-margin-left:5px}
+.episodes--scroll ol{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px)/4);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;padding:5px;margin:-5px;scrollbar-width:thin;scrollbar-color:var(--ink) transparent}
+.episodes--scroll li{scroll-snap-align:start;scroll-margin-left:5px}
 .video-stats>div[hidden]{display:none}
 .reel-links{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.6}
 .reel-links a{color:inherit}
