@@ -11,7 +11,7 @@ This is a plain HTML, CSS, and JavaScript site, with no build dependencies.
 - `assets/`: local images and video assets.
 - `script.js`: small progressive enhancements.
 
-Thirty-six original videos and their poster images are hosted locally. The four case-study cards and the two outdoor reel cards have video pickers (`.episodes`); tapping a thumbnail swaps the main player, label, and stats. Without JavaScript the thumbnails link directly to the video files. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
+Thirty-six original videos and their poster images are hosted locally. The four case-study cards and three outdoor reel cards have video pickers (`.episodes`); tapping a thumbnail swaps the main player, label, and stats. Without JavaScript the thumbnails link directly to the video files. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
 
 ## Updating work
 
