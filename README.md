@@ -19,7 +19,7 @@ Each `.video-card` in `index.html` contains its video, poster, written summary, 
 
 To add a video to a case study, add an `<li>` to that card's `.episodes` list with `href` (video), `data-poster`, `data-label`, `data-title`, and `data-stats` (`views|likes|comments|shares`; leave a value empty to hide that stat), then update the video count in `.episodes-label`.
 
-The sixteen case-study metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The six skydiving reel stats come from Natalia and her public Instagram posts (December 2026); the last reel has no verified likes or comments yet. The UGC selections have no metrics because none were verified for those clips.
+The sixteen case-study metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The six skydiving reel stats come from Natalia and her public Instagram posts (December 2026). The UGC selections have no metrics because none were verified for those clips.
 
 Photos, videos, brand logos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
