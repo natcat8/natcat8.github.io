@@ -81,7 +81,10 @@ document.querySelectorAll('.episodes').forEach((picker) => {
     source.src = episode.getAttribute('href');
     video.load();
     video.play().catch(() => {});
-    episode.dataset.stats.split('|').forEach((value, index) => { stats[index].textContent = value; });
+    episode.dataset.stats.split('|').forEach((value, index) => {
+      stats[index].textContent = value;
+      stats[index].parentElement.hidden = !value;
+    });
     type.textContent = `Video ${episodes.indexOf(episode) + 1} of ${episodes.length} · ${episode.dataset.title}`;
   });
 });
