@@ -19,7 +19,7 @@ Each `.video-card` in `index.html` contains its video, poster, written summary, 
 
 The four metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The UGC selections have no metrics because none were verified for those clips.
 
-Photos, videos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
+Photos, videos, brand logos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
 The original [Google Drive resume](https://drive.google.com/file/d/1XpC90VIA7q7XDYiVpaOP3bkbOxu581aH/view?usp=sharing) returned HTTP 401 during public-link verification. The live site uses an email-based “Request my resume” link instead. Replace it with a publicly shared resume when available; the Drive file's permissions were not changed.
 
