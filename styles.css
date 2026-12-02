@@ -64,6 +64,6 @@
 .reel-links a{color:inherit}
 .reel-links a{text-decoration:underline}
 /* Laptop+: four cards per row */
-@media(min-width:1101px){.video-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;align-items:stretch}.card-body{padding:16px 14px 4px}.card-body h3{font-size:22px;margin-bottom:10px}.card-body>p{font-size:10px;min-height:75px;margin-bottom:14px}.episodes{padding:10px 11px 4px}.episodes-label{font-size:7px}.episodes ol{gap:6px}.episode-num{font-size:7px;padding:3px 4px}}
+@media(min-width:851px){.video-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;align-items:stretch}.card-body{padding:16px 14px 4px}.card-body h3{font-size:22px;margin-bottom:10px}.card-body>p{font-size:10px;min-height:75px;margin-bottom:14px}.episodes{padding:10px 11px 4px}.episodes-label{font-size:7px}.episodes ol{gap:6px}.episode-num{font-size:7px;padding:3px 4px}}
 .episodes--scroll ol{grid-auto-columns:calc((100% - 18px)/3.4)}
 .mini-play{inset:auto auto 8px 8px;margin:0;width:30px;height:30px;font-size:12px}.mini-video img{object-position:60% 30%}
