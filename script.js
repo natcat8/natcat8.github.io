@@ -55,3 +55,33 @@ function revealLinkedStory() {
 }
 window.addEventListener('hashchange', revealLinkedStory);
 revealLinkedStory();
+
+// Case-study cards: switch the main player between the videos in that series.
+document.querySelectorAll('.episodes').forEach((picker) => {
+  const card = picker.closest('.video-card');
+  const video = card.querySelector('video');
+  const source = video.querySelector('source');
+  const type = card.querySelector('.episode-type');
+  const stats = [...card.querySelectorAll('.video-stats dd')];
+  const episodes = [...picker.querySelectorAll('.episode')];
+  picker.addEventListener('click', (event) => {
+    const episode = event.target.closest('.episode');
+    if (!episode) return;
+    event.preventDefault();
+    if (episode.getAttribute('aria-current') === 'true') {
+      video.play().catch(() => {});
+      return;
+    }
+    episodes.forEach((item) => item.removeAttribute('aria-current'));
+    episode.setAttribute('aria-current', 'true');
+    card.querySelector('.video-error')?.remove();
+    video.pause();
+    video.poster = episode.dataset.poster;
+    video.setAttribute('aria-label', episode.dataset.label);
+    source.src = episode.getAttribute('href');
+    video.load();
+    video.play().catch(() => {});
+    episode.dataset.stats.split('|').forEach((value, index) => { stats[index].textContent = value; });
+    type.textContent = `Video ${episodes.indexOf(episode) + 1} of ${episodes.length} · ${episode.dataset.title}`;
+  });
+});
