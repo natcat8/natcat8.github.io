@@ -21,6 +21,8 @@ The four metric sets were matched to the original Canva case-study video IDs and
 
 Photos, videos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
+The original [Google Drive resume](https://drive.google.com/file/d/1XpC90VIA7q7XDYiVpaOP3bkbOxu581aH/view?usp=sharing) returned HTTP 401 during public-link verification. The live site uses an email-based “Request my resume” link instead. Replace it with a publicly shared resume when available; the Drive file's permissions were not changed.
+
 ## Preview
 
 Run `python3 -m http.server 8000` from this directory, then open `http://localhost:8000`.
