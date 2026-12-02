@@ -27,7 +27,7 @@ The “10M views on featured videos (approx.)” stat rounds the 9,955,500 views
 
 Photos, videos, brand logos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
-The original [Google Drive resume](https://drive.google.com/file/d/1XpC90VIA7q7XDYiVpaOP3bkbOxu581aH/view?usp=sharing) returned HTTP 401 during public-link verification. The live site uses an email-based “Request my resume” link instead. Replace it with a publicly shared resume when available; the Drive file's permissions were not changed.
+The résumé download in the welcome and About sections uses `assets/natalia-torres-resume.pdf`, a text-based PDF created from Natalia's supplied résumé screenshots. To update both links, replace this file with the latest public-facing PDF at the same path.
 
 ## Preview
 
