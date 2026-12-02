@@ -23,6 +23,8 @@ The sixteen case-study metric sets were matched to the original Canva case-study
 
 Tech + AI community likes and comments come from the supplied public Instagram posts (December 2026). Views and shares are unverified, so these five clips keep the supplied order until comparable view counts are available.
 
+The “9.7M+ views on featured videos” stat rounds down the 9,774,600 views summed once per video across the 35 picker entries with known view counts. It excludes the community videos with unknown counts and all unlisted work (including The Dodo). It is not a career-total estimate or a count of unique viewers; recalculate it when view counts change.
+
 Photos, videos, brand logos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
 The original [Google Drive resume](https://drive.google.com/file/d/1XpC90VIA7q7XDYiVpaOP3bkbOxu581aH/view?usp=sharing) returned HTTP 401 during public-link verification. The live site uses an email-based “Request my resume” link instead. Replace it with a publicly shared resume when available; the Drive file's permissions were not changed.
