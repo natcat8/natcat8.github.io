@@ -11,7 +11,7 @@ This is a plain HTML, CSS, and JavaScript site, with no build dependencies.
 - `assets/`: local images and video assets.
 - `script.js`: small progressive enhancements.
 
-Thirty-five original videos and their poster images are hosted locally. The four case-study cards and three outdoor reel cards have video pickers (`.episodes`); tapping a thumbnail swaps the main player, label, and stats. Without JavaScript the thumbnails link directly to the video files. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
+Forty original videos and their poster images are hosted locally. The four case-study cards, Tech + AI community card, and three outdoor reel cards have video pickers (`.episodes`); tapping a thumbnail swaps the main player, label, and stats. Without JavaScript the thumbnails link directly to the video files. Videos load only when played; native controls work without JavaScript. Filters and single-video-at-a-time playback are progressive enhancements.
 
 ## Updating work
 
@@ -20,6 +20,8 @@ Each `.video-card` in `index.html` contains its video, poster, written summary, 
 To add a video to a case study, add an `<li>` to that card's `.episodes` list with `href` (video), `data-poster`, `data-label`, `data-title`, and `data-stats` (`views|likes|comments|shares`; leave a value empty to hide that stat), then update the video count in `.episodes-label`. Keep videos ordered by views from highest to lowest, except the Outdoor adventures picker, which intentionally keeps its original order.
 
 The sixteen case-study metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The outdoor reel stats come from Natalia and her public Instagram posts (December 2026); views and shares come from Natalia, as do all four stats for outdoor explainer video 5. For the four GitHub Universe 2026 reels (videos 5–8), views and shares come from Natalia, and likes and comments come from GitHub’s public Instagram posts (December 2026).
+
+Tech + AI community likes and comments come from the supplied public Instagram posts (December 2026). Views and shares are unverified, so these five clips keep the supplied order until comparable view counts are available.
 
 Photos, videos, brand logos, testimonials, and factual source copy come from Natalia's existing portfolio, https://nataliabtorres.com/. Testimonial excerpts preserve the original wording and attribution. Pixel landscape graphics and the site layout were created for this redesign. Google Fonts supplies Pixelify Sans, Press Start 2P, and DM Sans, with local system fallbacks.
 
