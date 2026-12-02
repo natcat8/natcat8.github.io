@@ -23,3 +23,24 @@
 @media(max-width:600px){.brands-section{margin-top:40px}.brand-logos{gap:12px}.brand-logos li{flex-basis:140px;max-width:calc(50% - 6px);min-height:84px;padding:16px}.brand-logos img{max-height:34px}.brand-logos .logo-tall{max-height:48px}}
 @media(prefers-reduced-motion:reduce){.hero-social a{transition:none}.hero-social a:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Legibility: crisp 8-bit numerals and larger reading text */
+.numbers-section{padding-block:0 30px}
+.stat-tile strong{font-family:var(--pixel);font-size:34px;letter-spacing:0;line-height:1.2;font-weight:400}
+.stat-tile strong>span{font-size:26px}
+.stat-tile .stat-words{font-size:19px;letter-spacing:0;line-height:1.5;padding-block:4px;text-align:center}
+.stat-tile>span{font-size:13px;margin-top:6px}
+.video-stats dd{font-family:var(--pixel);font-size:13px;letter-spacing:0;line-height:1.4}
+.video-stats dt{font-size:9px}
+.hero-description{font-size:16px}
+.about-copy>p:not(.pixel-label):not(.about-lead){font-size:15px;line-height:1.8}
+.quote blockquote{font-size:15px;line-height:1.8}
+.quote figcaption span{font-size:12px}
+.hero-footnote{font-size:11px}
+@media(max-width:850px){.stat-tile strong{font-size:26px}.stat-tile strong>span{font-size:20px}.stat-tile .stat-words{font-size:15px}.about-copy>p:not(.pixel-label):not(.about-lead){font-size:14px}}
+@media(max-width:600px){.stat-tile strong{font-size:20px}.stat-tile strong>span{font-size:15px}.stat-tile .stat-words{font-size:12px;max-width:110px}.stat-tile>span{font-size:11px}.video-stats dd{font-size:12px}.hero-description,.about-copy>p:not(.pixel-label):not(.about-lead){font-size:15px}.quote blockquote{font-size:14px}}
+.stat-tile strong{letter-spacing:3px}
+@media(max-width:600px){.numbers-grid{grid-template-columns:1fr}.stat-tile{border-right:0;border-bottom:2px solid var(--ink);padding:22px 15px}.stat-tile:nth-child(3){border:0}.stat-tile strong{font-size:36px}.stat-tile .stat-words{font-size:22px}}
+.stat-tile strong>span{font-size:.75em!important;color:#a65535}
+.stat-tile .stat-words{letter-spacing:0}
+@media(max-width:600px){.stat-tile .stat-words{font-size:21px;width:auto;max-width:none;letter-spacing:1px}}
