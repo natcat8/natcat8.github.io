@@ -31,9 +31,9 @@ videos.forEach((video) => {
       if (other !== video) other.pause();
     });
   });
-  video.addEventListener('error', () => {
+  const showVideoError = () => {
     const frame = video.closest('.video-frame');
-    if (frame.querySelector('.video-error')) return;
+    if (frame.parentElement.querySelector('.video-error')) return;
     const message = document.createElement('p');
     message.className = 'video-error';
     message.setAttribute('role', 'alert');
@@ -43,7 +43,9 @@ videos.forEach((video) => {
     link.textContent = 'Explore the original portfolio instead ↗';
     message.append(link);
     frame.after(message);
-  });
+  };
+  video.addEventListener('error', showVideoError);
+  video.querySelector('source').addEventListener('error', showVideoError);
 });
 
 // Deep links must also reveal cards hidden by an active filter.
