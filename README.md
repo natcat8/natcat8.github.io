@@ -17,7 +17,7 @@ Thirty-five original videos and their poster images are hosted locally. The four
 
 Each `.video-card` in `index.html` contains its video, poster, written summary, and optional metric badges. Put new media in `assets/`, use descriptive filenames, keep `preload="none"` and `playsinline`, and update the video label and summary. Include captions in video exports or add a WebVTT track for new spoken content.
 
-To add a video to a case study, add an `<li>` to that card's `.episodes` list with `href` (video), `data-poster`, `data-label`, `data-title`, and `data-stats` (`views|likes|comments|shares`; leave a value empty to hide that stat), then update the video count in `.episodes-label`.
+To add a video to a case study, add an `<li>` to that card's `.episodes` list with `href` (video), `data-poster`, `data-label`, `data-title`, and `data-stats` (`views|likes|comments|shares`; leave a value empty to hide that stat), then update the video count in `.episodes-label`. Keep videos ordered by views from highest to lowest, except the Outdoor adventures picker, which intentionally keeps its original order.
 
 The sixteen case-study metric sets were matched to the original Canva case-study video IDs and their adjacent statistics. They are historical snapshots, not live counters. Do not mix metrics between clips. The outdoor reel stats come from Natalia and her public Instagram posts (December 2026); views and shares come from Natalia, as do all four stats for outdoor explainer video 5. For the four GitHub Universe 2026 reels (videos 5–8), views and shares come from Natalia, and likes and comments come from GitHub’s public Instagram posts (December 2026).
 
