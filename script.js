@@ -4,6 +4,7 @@ const filters = document.querySelector('.filters');
 const cards = [...document.querySelectorAll('.video-card')];
 const videos = [...document.querySelectorAll('video')];
 const status = document.getElementById('filter-status');
+const compactStat = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
 
 filters.hidden = false;
 filters.addEventListener('click', (event) => {
@@ -99,7 +100,7 @@ document.querySelectorAll('.episodes').forEach((picker) => {
     video.play().catch(() => {});
     const statValues = episode.dataset.stats.split('|');
     statValues.forEach((value, index) => {
-      stats[index].textContent = value;
+      stats[index].textContent = value.includes(',') ? compactStat.format(Number(value.replaceAll(',', ''))) : value;
       stats[index].parentElement.hidden = !value;
     });
     card.querySelector('.video-stats').hidden = !statValues.some(Boolean);

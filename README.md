@@ -23,7 +23,7 @@ The sixteen case-study metric sets were matched to the original Canva case-study
 
 Tech + AI community views and shares come from Natalia, and likes and comments come from the supplied public Instagram posts (December 2026).
 
-The Dodo clips and posters come from the seven Instagram reels supplied by Natalia. Their exact views (`video_view_count`), likes (`edge_liked_by.count`), and comments (`edge_media_to_comment.count`) are public Instagram embed snapshots retrieved December 3, 2026. Shares are unavailable and are hidden, not assumed zero.
+The Dodo clips and posters come from the seven Instagram reels supplied by Natalia. Their exact views (`video_view_count`), likes (`edge_liked_by.count`), and comments (`edge_media_to_comment.count`) are public Instagram embed snapshots retrieved December 3, 2026. Exact counts remain in `data-stats`; comma-separated numbers display in compact notation so they fit the cards. Shares are unavailable and are hidden, not assumed zero.
 
 The “23M views on featured videos (approx.)” stat rounds the 23,280,786 views summed once per video across the 46 local picker entries to the nearest million: the previous 9,955,500 plus 13,325,286 from The Dodo. It excludes unlisted work and is not a career-total estimate or a count of unique viewers; recalculate it when view counts change.
 
