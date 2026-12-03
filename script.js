@@ -39,8 +39,13 @@ videos.forEach((video) => {
     message.setAttribute('role', 'alert');
     message.textContent = 'This video couldn’t load. ';
     const link = document.createElement('a');
-    link.href = 'https://nataliabtorres.com/';
-    link.textContent = 'Explore the original portfolio instead ↗';
+    const card = video.closest('.video-card');
+    const episode = card.querySelector('.episode[aria-current="true"]');
+    const original = card.id === 'the-dodo'
+      ? [...card.querySelectorAll('.reel-links a')].find((item) => item.textContent === episode.dataset.title)
+      : null;
+    link.href = original?.href || 'https://nataliabtorres.com/';
+    link.textContent = original ? 'Watch on Instagram instead ↗' : 'Explore the original portfolio instead ↗';
     message.append(link);
     frame.after(message);
   };
@@ -113,35 +118,3 @@ welcomeVideo.addEventListener('click', (event) => {
   card.querySelector('video').focus({ preventScroll: true });
   card.scrollIntoView();
 });
-
-const dodoCard = document.getElementById('the-dodo');
-const dodoDialog = document.getElementById('dodo-dialog');
-if (typeof dodoDialog.showModal === 'function') {
-  const preview = dodoCard.querySelector('.reel-preview');
-  const frame = dodoDialog.querySelector('iframe');
-  const heading = dodoDialog.querySelector('h3');
-  const external = dodoDialog.querySelector('.dodo-external');
-  dodoCard.querySelectorAll('[data-dodo-reel]').forEach((reel) => reel.setAttribute('aria-haspopup', 'dialog'));
-  dodoCard.addEventListener('click', (event) => {
-    const reel = event.target.closest('[data-dodo-reel]');
-    if (!reel || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    videos.forEach((video) => video.pause());
-    const title = reel.dataset.dodoReel;
-    if (reel.matches('.episode')) {
-      markCurrentEpisode(reel);
-      preview.href = reel.href;
-      preview.dataset.dodoReel = title;
-      preview.setAttribute('aria-label', reel.getAttribute('aria-label'));
-      preview.querySelector('img').src = reel.querySelector('img').src;
-    }
-    heading.textContent = title;
-    external.href = reel.href;
-    frame.title = `${title} — Instagram Reel`;
-    frame.src = reel.href.replace('/reel/', '/p/') + 'embed/';
-    dodoDialog.showModal();
-  });
-  dodoDialog.addEventListener('close', () => {
-    if (!dodoDialog.open) frame.removeAttribute('src');
-  });
-}

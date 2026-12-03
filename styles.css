@@ -69,16 +69,3 @@
 .mini-play{inset:auto auto 8px 8px;margin:0;width:30px;height:30px;font-size:12px}.mini-video img{object-position:60% 30%}
 
 .dodo-card .card-topline{background:var(--pink)}
-.reel-preview{position:absolute;inset:0;display:block}
-.reel-preview img{display:block;width:100%;height:100%;object-fit:contain}
-.reel-preview .mini-play{width:44px;height:44px}
-.reel-preview:hover .mini-play{background:var(--yellow)}
-.reel-preview:focus-visible{outline-offset:-6px}
-.dodo-dialog{color:var(--ink);width:min(420px,calc(100% - 12px));max-width:none;max-height:calc(100% - 12px);padding:0}
-.dodo-dialog:not([open]){display:none}
-.dodo-dialog::backdrop{background:#142b25cf}
-.dodo-dialog-bar{display:flex;justify-content:space-between;align-items:start;gap:12px;padding:12px;border-bottom:2px solid var(--ink)}
-.dodo-dialog-bar h3{margin:0;font-size:21px;line-height:1.15}
-.dodo-external{display:inline-flex;align-items:center;gap:4px;min-height:32px;text-decoration:underline;font-size:12px;font-weight:700}
-.dodo-close{display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--ink);background:var(--yellow);font-size:24px;line-height:1}
-.dodo-dialog iframe{display:block;width:100%;height:min(735px,calc(100dvh - 120px));border:0;background:#fff}
