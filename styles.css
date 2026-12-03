@@ -69,18 +69,11 @@
 .mini-play{inset:auto auto 8px 8px;margin:0;width:30px;height:30px;font-size:12px}.mini-video img{object-position:60% 30%}
 
 .dodo-card .card-topline{background:var(--pink)}
-.dodo-frame{background:radial-gradient(circle,#203b3226 1px,transparent 1.5px) 2px 2px/13px 13px,linear-gradient(155deg,#ffe6bc,var(--peach));display:grid}
-.dodo-cover{display:grid;align-content:center;justify-items:center;gap:22px;padding:14px;color:var(--ink);text-align:center}
-.dodo-cover:focus-visible{outline-offset:-6px}
-.dodo-sticker{display:block;width:min(100%,190px);padding:16px 12px;border:2px solid var(--ink);background:var(--paper);box-shadow:4px 4px 0 var(--ink);transform:rotate(-5deg)}
-.dodo-sticker img{display:block;width:100%;height:auto}
-.dodo-watch{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:6px 10px;border:2px solid var(--ink);background:var(--green);box-shadow:3px 3px 0 var(--ink);color:var(--paper);font-weight:700;font-size:12px}
-.dodo-cover:hover .dodo-watch{background:#30654d}
-.dodo-reels{padding:10px 11px 6px;border-top:2px solid var(--ink)}
-.dodo-reels ol{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--ink) transparent;list-style:none;padding:5px;margin:-5px}
-.dodo-reels a{display:grid;place-items:center;min-height:44px;padding:4px 8px;border:2px solid var(--ink);background:var(--mint);color:var(--ink);white-space:nowrap;font-size:11px;font-weight:700}
-.dodo-reels a:hover{background:var(--yellow)}
-.dodo-reels a:focus-visible{outline-offset:1px}
+.reel-preview{position:absolute;inset:0;display:block}
+.reel-preview img{display:block;width:100%;height:100%;object-fit:contain}
+.reel-preview .mini-play{width:44px;height:44px}
+.reel-preview:hover .mini-play{background:var(--yellow)}
+.reel-preview:focus-visible{outline-offset:-6px}
 .dodo-dialog{color:var(--ink);width:min(420px,calc(100% - 12px));max-width:none;max-height:calc(100% - 12px);padding:0}
 .dodo-dialog:not([open]){display:none}
 .dodo-dialog::backdrop{background:#142b25cf}

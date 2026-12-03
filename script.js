@@ -59,13 +59,23 @@ function revealLinkedStory() {
 window.addEventListener('hashchange', revealLinkedStory);
 revealLinkedStory();
 
+function markCurrentEpisode(episode) {
+  const list = episode.closest('ol');
+  list.querySelector('[aria-current="true"]')?.removeAttribute('aria-current');
+  episode.setAttribute('aria-current', 'true');
+  if (list.scrollWidth > list.clientWidth) {
+    const item = episode.parentElement;
+    list.scrollTo({ left: Math.max(0, item.offsetLeft - list.offsetLeft - (list.clientWidth - item.offsetWidth) / 2), behavior: 'smooth' });
+  }
+}
+
 // Case-study cards: switch the main player between the videos in that series.
 document.querySelectorAll('.episodes').forEach((picker) => {
   const card = picker.closest('.video-card');
   const video = card.querySelector('video');
+  if (!video) return;
   const source = video.querySelector('source');
   const stats = [...card.querySelectorAll('.video-stats dd')];
-  const episodes = [...picker.querySelectorAll('.episode')];
   picker.addEventListener('click', (event) => {
     const episode = event.target.closest('.episode');
     if (!episode) return;
@@ -74,13 +84,7 @@ document.querySelectorAll('.episodes').forEach((picker) => {
       video.play().catch(() => {});
       return;
     }
-    episodes.forEach((item) => item.removeAttribute('aria-current'));
-    episode.setAttribute('aria-current', 'true');
-    const list = episode.closest('ol');
-    if (list.scrollWidth > list.clientWidth) {
-      const item = episode.parentElement;
-      list.scrollTo({ left: Math.max(0, item.offsetLeft - list.offsetLeft - (list.clientWidth - item.offsetWidth) / 2), behavior: 'smooth' });
-    }
+    markCurrentEpisode(episode);
     card.querySelector('.video-error')?.remove();
     video.pause();
     video.poster = episode.dataset.poster;
@@ -113,6 +117,7 @@ welcomeVideo.addEventListener('click', (event) => {
 const dodoCard = document.getElementById('the-dodo');
 const dodoDialog = document.getElementById('dodo-dialog');
 if (typeof dodoDialog.showModal === 'function') {
+  const preview = dodoCard.querySelector('.reel-preview');
   const frame = dodoDialog.querySelector('iframe');
   const heading = dodoDialog.querySelector('h3');
   const external = dodoDialog.querySelector('.dodo-external');
@@ -122,9 +127,17 @@ if (typeof dodoDialog.showModal === 'function') {
     if (!reel || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     videos.forEach((video) => video.pause());
-    heading.textContent = reel.dataset.dodoReel;
+    const title = reel.dataset.dodoReel;
+    if (reel.matches('.episode')) {
+      markCurrentEpisode(reel);
+      preview.href = reel.href;
+      preview.dataset.dodoReel = title;
+      preview.setAttribute('aria-label', reel.getAttribute('aria-label'));
+      preview.querySelector('img').src = reel.querySelector('img').src;
+    }
+    heading.textContent = title;
     external.href = reel.href;
-    frame.title = `${reel.dataset.dodoReel} — Instagram Reel`;
+    frame.title = `${title} — Instagram Reel`;
     frame.src = reel.href.replace('/reel/', '/p/') + 'embed/';
     dodoDialog.showModal();
   });
