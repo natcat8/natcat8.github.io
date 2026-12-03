@@ -20,7 +20,7 @@ filters.addEventListener('click', (event) => {
     const show = selected === 'all' || card.dataset.category.split(' ').includes(selected);
     card.hidden = !show;
     if (show) visible += 1;
-    else card.querySelector('video').pause();
+    else card.querySelector('video')?.pause();
   });
   status.textContent = `${visible} ${visible === 1 ? 'story' : 'stories'} shown.`;
 });
@@ -50,8 +50,11 @@ videos.forEach((video) => {
 
 // Deep links must also reveal cards hidden by an active filter.
 function revealLinkedStory() {
-  const card = cards.find((item) => `#${item.id}` === window.location.hash);
-  if (card?.hidden) filters.querySelector('[data-filter="all"]').click();
+  const card = document.getElementById(window.location.hash.slice(1))?.closest('.video-card');
+  if (card?.hidden) {
+    filters.querySelector('[data-filter="all"]').click();
+    card.scrollIntoView();
+  }
 }
 window.addEventListener('hashchange', revealLinkedStory);
 revealLinkedStory();
@@ -93,3 +96,39 @@ document.querySelectorAll('.episodes').forEach((picker) => {
     card.querySelector('.video-stats').hidden = !statValues.some(Boolean);
   });
 });
+
+const welcomeVideo = document.querySelector('.mini-video a[data-video-card]');
+welcomeVideo.addEventListener('click', (event) => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const card = document.getElementById(welcomeVideo.dataset.videoCard);
+  const episode = [...card.querySelectorAll('.episode')].find((item) => item.href === welcomeVideo.href);
+  if (!episode) return;
+  event.preventDefault();
+  if (card.hidden) filters.querySelector('[data-filter="all"]').click();
+  episode.click();
+  card.querySelector('video').focus({ preventScroll: true });
+  card.scrollIntoView();
+});
+
+const dodoCard = document.getElementById('the-dodo');
+const dodoDialog = document.getElementById('dodo-dialog');
+if (typeof dodoDialog.showModal === 'function') {
+  const frame = dodoDialog.querySelector('iframe');
+  const heading = dodoDialog.querySelector('h3');
+  const external = dodoDialog.querySelector('.dodo-external');
+  dodoCard.querySelectorAll('[data-dodo-reel]').forEach((reel) => reel.setAttribute('aria-haspopup', 'dialog'));
+  dodoCard.addEventListener('click', (event) => {
+    const reel = event.target.closest('[data-dodo-reel]');
+    if (!reel || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    videos.forEach((video) => video.pause());
+    heading.textContent = reel.dataset.dodoReel;
+    external.href = reel.href;
+    frame.title = `${reel.dataset.dodoReel} — Instagram Reel`;
+    frame.src = reel.href.replace('/reel/', '/p/') + 'embed/';
+    dodoDialog.showModal();
+  });
+  dodoDialog.addEventListener('close', () => {
+    if (!dodoDialog.open) frame.removeAttribute('src');
+  });
+}
